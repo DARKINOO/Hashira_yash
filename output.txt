@@ -1,0 +1,17 @@
+Hashira Placements Assignment - Complete Solution (Fixed)
+========================================================
+
+Test Case 1: Test Case 1 (Sample)
+Constant Term: 3
+Status: SUCCESS
+----------------------------------------
+Test Case 2: Test Case 2 (Main)
+Constant Term: 1193688716
+Status: SUCCESS
+----------------------------------------
+
+Execution Details:
+Timestamp: 2025-09-03T06:40:40.507Z
+Algorithm: Modular Lagrange Interpolation
+Language: JavaScript (Node.js)
+Total Test Cases: 2

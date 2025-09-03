@@ -1,0 +1,24 @@
+{
+  "name": "hashira-placements-solver",
+  "version": "1.0.0",
+  "description": "Polynomial reconstruction solver for Hashira Placements assignment using Lagrange interpolation",
+  "main": "hashira_solver.js",
+  "scripts": {
+    "start": "node hashira_solver.js",
+    "test": "node hashira_solver.js"
+  },
+  "keywords": [
+    "polynomial",
+    "interpolation",
+    "lagrange",
+    "shamir",
+    "secret-sharing",
+    "cryptography",
+    "javascript"
+  ],
+  "author": "Student Submission",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
